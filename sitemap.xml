@@ -24,7 +24,7 @@
 </url>
 <url>
   <loc>https://www.duiwer.com.tw/productAll.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
@@ -134,7 +134,7 @@
 </url>
 <url>
   <loc>https://www.duiwer.com.tw/productPoloIndex.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-11</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
@@ -2012,12 +2012,17 @@
 </url>
 <url>
   <loc>https://www.duiwer.com.tw/productPoloShort.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-11</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
   <loc>https://www.duiwer.com.tw/C0017.html</loc>
     <lastmod>2026-10-15</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.duiwer.com.tw/K0022.html</loc>
+    <lastmod>2026-12-11</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
