@@ -235,6 +235,15 @@
     width: 100%;
     margin-bottom: 10px;
 }
+.mainProductContainer .productContainer .product .imgContainer .width20{
+    width: 20%;
+}
+.mainProductContainer .productContainer .product .imgContainer .width25{
+    width: 25%;
+}
+.mainProductContainer .productContainer .product .imgContainer .width30{
+    width: 30%;
+}
 .mainProductContainer .productContainer .product .imgContainer .width40{
     width: 40%;
 }
