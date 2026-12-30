@@ -1118,6 +1118,14 @@ body{
         width: 75%;
         float: left;
     }
+    .col-tablet-74{
+        width: 74%;
+        float: left;
+    }
+    .col-tablet-70{
+        width: 70%;
+        float: left;
+    }
     .col-tablet-68{
         width: 68%;
         float: left;
@@ -1192,6 +1200,14 @@ body{
     }
     .col-tablet-24{
         width: 24%;
+        float: left;
+    }
+    .col-tablet-23{
+        width: 23%;
+        float: left;
+    }
+    .col-tablet-22{
+        width: 22%;
         float: left;
     }
     .col-tablet-20{
@@ -1351,6 +1367,10 @@ body{
     }
     .col-desktop-29{
         width: 29%;
+        float: left;
+    }
+    .col-desktop-28{
+        width: 28%;
         float: left;
     }
     .col-desktop-25{

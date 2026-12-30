@@ -210,6 +210,10 @@
 }
 .mainProductContainer .productContainer .productSales{
     border: 4px double #000;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 .mainProductContainer .productContainer .width50{
     width: 50%;
@@ -221,7 +225,7 @@
     transform: scale(1.1);
 }
 .mainProductContainer .productContainer .product .imgContainer{
-    height: 200px;
+    height: 380px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -438,9 +442,6 @@
         border: 3px dashed #fff;
         padding: 4px;
     }
-    .mainProductContainer{
-        padding: 0 20px;
-    }
     .mainProductContainer button,.otherBannerContainer .clothTopBtn{
         bottom: 10px;
         right: 10px;
@@ -452,6 +453,7 @@
     }
     .mainProductContainer .mainContainer{
         margin-top: 40px;
+        padding-left: 20px;
     }
     .mainProductContainer .mainContainer ul li i{
         font-size: 10px;
@@ -491,14 +493,14 @@
     .mainProductContainer .productContainer .product{
         margin-left: 20px;
         margin-bottom: 20px;
-        width: 30%;
+        /* width: 90%; */
         padding-top: 30px;
     }
     .mainProductContainer .productContainer p{
         font-size: 12px;
     }
     .mainProductContainer .productContainer .product .imgContainer{
-        height: 200px;
+        height: 370px;
     }
     .mainProductContainer .productContainer .product .imgContainer img{
         width: 100%;
@@ -523,7 +525,7 @@
         transform: scale(1.1);
     }
     .mainProductContainer .productContainer .productLong .imgContainer{
-        height: 250px;
+        height: 200px;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -626,10 +628,6 @@
         border: 3px dashed #fff;
         padding: 4px;
     }
-    .mainProductContainer{
-        padding: 0 20px;
-        display: flex;
-    }
     .mainProductContainer button,.otherBannerContainer .clothTopBtn{
         bottom: 10px;
         right: 10px;
@@ -642,7 +640,6 @@
     }
     .mainProductContainer .mainContainer{
         margin-top: 40px;
-        /* width: 100%; */
     }
     .mainProductContainer .mainContainer .slideFixed{
         padding-left: 20px;
@@ -699,23 +696,24 @@
     .mainProductContainer .productContainer .product{
         margin-left: 20px;
         margin-bottom: 20px;
-        width: 30%;
+        width: 44%;
     }
     .mainProductContainer .productContainer p{
         font-size: 11px;
     }
     .mainProductContainer .productContainer .product .imgContainer{
-        height: 200px;
+        height: 180px;
     }
     .mainProductContainer .productContainer .product .imgContainer img{
         width: 100%;
         margin-bottom: 10px;
     }
     .mainProductContainer .productContainer .product .aText{
-        padding: 0 14px;
+        padding: 0 10px;
+        line-height: 15px;
     }
     .mainProductContainer .productContainer .product .aText a{
-        font-size: 13px;
+        font-size: 11px;
     }
     .mainProductContainer .productContainer .productLong .imgContainer a{
         width: 100%;
@@ -867,32 +865,37 @@
         padding-top: 30px;
     }
     .mainProductContainer .productContainer .product{
-        margin-left: 60px;
-        margin-bottom: 20px;
+        margin-left: 20px;
+        margin-bottom: 10px;
+        width: 40%;
     }
     .mainProductContainer .productContainer p{
         font-size: 10px;
     }
     .mainProductContainer .productContainer .product .imgContainer{
-        height: 140px;
+        height: 60px;
     }
     .mainProductContainer .productContainer .product .imgContainer img{
         width: 100%;
-        margin-bottom: 10px;
+        margin-bottom: 26px;
     }
-    .mainProductContainer .productContainer .product .imgContainer .width62{
-        height: 200px;
+    .mainProductContainer .productContainer .product .imgContainer .height100{
+        height: 100px;
         width: 100%;
     }
     .mainProductContainer .productContainer .product .aText{
-        padding: 0 14px;
-        line-height: 14px;
+        padding: 24px 6px 4px 6px;
+        line-height: 4px;
     }
     .mainProductContainer .productContainer .product .aText a{
-        font-size: 10px;
+        font-size: 6px;
     }
     .mainProductContainer .productContainer .productLong .imgContainer a{
         width: 90%;
+    }
+    .mainProductContainer .productContainer .productSales{
+        margin-left: 10px;
+        width: 100%;
     }
     .clothUl{
         margin: 520px 0px 0 0;
@@ -1043,35 +1046,37 @@
     .mainProductContainer .productContainer p{
         font-size: 8px;
     }
-    .mainProductContainer .productContainer .productSales{
-        border: 3px double #000;
-    }
     .mainProductContainer .productContainer .product{
         margin-left: 20px;
         margin-bottom: 10px;
         margin-top: 10px;
         padding-top: 0px;
-        width: 40%;
+        width: 39%;
+    }
+    .mainProductContainer .productContainer .productSales{
+        border: 3px double #000;
+        width: 100%;
     }
     .mainProductContainer .productContainer .product .imgContainer{
-        height: 170px;
+        height: 80px;
     }
     .mainProductContainer .productContainer .product .imgContainer img{
         width: 100%;
         margin-bottom: 0px;
     }
-    .mainProductContainer .productContainer .product .imgContainer .width62{
+    .mainProductContainer .productContainer .product .imgContainer .height80{
         width: 100%;
-        height: 250px;
+        height: 80px;
     }
     .mainProductContainer .productContainer .product .aText{
         padding: 0 4px;
+        line-height: 9px;
         display: flex;
         justify-content: center;
         align-items: center;
     }
     .mainProductContainer .productContainer .product .aText a{
-        font-size: 7px;
+        font-size: 6px;
         padding: 0;
     }
     .mainProductContainer .productContainer .productLong .imgContainer a{
@@ -1266,22 +1271,25 @@
         font-size: 7px;
     }
     .mainProductContainer .productContainer .product{
-        margin-left: 20px;
+        margin-left: 14px;
         margin-bottom: 10px;
         margin-top: 10px;
         padding-top: 0px;
         width: 40%;
     }
+    .mainProductContainer .productContainer .productSales{
+        width: 100%;
+    }
     .mainProductContainer .productContainer .product .imgContainer{
-        height: 120px;
+        height: 60px;
     }
     .mainProductContainer .productContainer .product .imgContainer img{
         width: 100%;
         margin-bottom: 0px;
     }
-    .mainProductContainer .productContainer .product .imgContainer .width62{
+    .mainProductContainer .productContainer .product .imgContainer .height50{
         width: 100%;
-        height: 250px;
+        height: 50px;
     }
     .mainProductContainer .productContainer .product .aText{
         padding: 0 4px;
@@ -1291,8 +1299,8 @@
     }
     .mainProductContainer .productContainer .product .aText a{
         margin-top: 10px;
-        font-size: 6px;
-        line-height: 10px;
+        font-size: 5px;
+        line-height: 7px;
         padding: 0;
     }
     .mainProductContainer .productContainer .productLong .imgContainer a{
@@ -1451,8 +1459,11 @@
         padding-top: 0px;
         width: 38%;
     }
+    .mainProductContainer .productContainer .productSales{
+        width: 100%;
+    }
     .mainProductContainer .productContainer .product .imgContainer{
-        height: 120px;
+        height: 55px;
     }
     .mainProductContainer .productContainer .product .imgContainer img{
         width: 100%;
@@ -1463,13 +1474,14 @@
         height: 250px;
     }
     .mainProductContainer .productContainer .product .aText{
-        padding: 0 4px;
+        padding: 0 2px;
         display: flex;
         justify-content: center;
         align-items: center;
     }
     .mainProductContainer .productContainer .product .aText a{
-        font-size: 6px;
+        font-size: 4px;
+        line-height: 6px;
         padding: 0;
     }
     .mainProductContainer .productContainer .productLong .imgContainer a{
@@ -1632,14 +1644,17 @@
         font-size: 5px;
     }
     .mainProductContainer .productContainer .product{
-        margin-left: 20px;
+        margin-left: 10px;
         margin-bottom: 8px;
         margin-top: 8px;
         padding-top: 0px;
-        width: 36%;
+        width: 40%;
+    }
+    .mainProductContainer .productContainer .productSales{
+        width: 100%;
     }
     .mainProductContainer .productContainer .product .imgContainer{
-        height: 100px;
+        height: 50px;
     }
     .mainProductContainer .productContainer .product .imgContainer img{
         width: 100%;
@@ -1656,7 +1671,7 @@
         align-items: center;
     }
     .mainProductContainer .productContainer .product .aText a{
-        font-size: 6px;
+        font-size: 4px;
         padding: 0;
     }
     .mainProductContainer .productContainer .productLong .imgContainer a{
