@@ -215,6 +215,10 @@
     flex-direction: column;
     justify-content: space-between;
 }
+.mainProductContainer .productContainer .productInStock{
+    width: 29%;
+    height: 350px;
+}
 .mainProductContainer .productContainer .width50{
     width: 50%;
 }
@@ -718,6 +722,10 @@
     .mainProductContainer .productContainer .productLong .imgContainer a{
         width: 100%;
     }
+    .mainProductContainer .productContainer .productInStock{
+        width: 28%;
+        height: 246px;
+    }
     .clothUl{
         margin: 520px 0px 0 0;
     }
@@ -896,6 +904,10 @@
     .mainProductContainer .productContainer .productSales{
         margin-left: 10px;
         width: 100%;
+    }
+    .mainProductContainer .productContainer .productInStock{
+        width: 22%;
+        height: 124px;
     }
     .clothUl{
         margin: 520px 0px 0 0;
@@ -1086,6 +1098,10 @@
         letter-spacing: 0.3px;
         font-size: 3px;
     }
+    .mainProductContainer .productContainer .productInStock{
+        width: 23%;
+        height: 120px;
+    }
     .clothUl{
         margin: 520px 0px 0 0;
     }
@@ -1164,6 +1180,10 @@
         padding: 0px;
         padding: 5px 0;
         margin-right: 0;
+    }
+    .mainProductContainer .productContainer .productInStock{
+        width: 23%;
+        height: 124px;
     }
     .clothSortImgContainer p{
         font-size: 11px;
@@ -1305,6 +1325,10 @@
     }
     .mainProductContainer .productContainer .productLong .imgContainer a{
         width: 84%;
+    }
+    .mainProductContainer .productContainer .productInStock{
+        width: 24%;
+        height: 114px;
     }
     .clothUl{
         margin: 520px 0px 0 0;
@@ -1486,6 +1510,10 @@
     }
     .mainProductContainer .productContainer .productLong .imgContainer a{
         width: 84%;
+    }
+    .mainProductContainer .productContainer .productInStock{
+        width: 21%;
+        height: 94px;
     }
     .clothUl{
         margin: 520px 0px 0 0;
@@ -1676,6 +1704,10 @@
     }
     .mainProductContainer .productContainer .productLong .imgContainer a{
         width: 84%;
+    }
+    .mainProductContainer .productContainer .productInStock{
+        width: 25%;
+        height: 96px;
     }
     .clothUl{
         margin: 520px 0px 0 0;

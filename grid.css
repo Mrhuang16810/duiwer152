@@ -1122,6 +1122,18 @@ body{
         width: 74%;
         float: left;
     }
+    .col-tablet-73{
+        width: 73%;
+        float: left;
+    }
+    .col-tablet-72{
+        width: 72%;
+        float: left;
+    }
+    .col-tablet-71{
+        width: 71%;
+        float: left;
+    }
     .col-tablet-70{
         width: 70%;
         float: left;
